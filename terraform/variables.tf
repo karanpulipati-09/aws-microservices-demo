@@ -40,6 +40,12 @@ variable "vpc_cidr" {
   default     = "10.0.0.0/16"
 }
 
+variable "cluster_version" {
+  description = "EKS control plane minor version. 1.32/1.33 are extended support and cost 6x more per hour."
+  type        = string
+  default     = "1.34"
+}
+
 variable "instance_type" {
   description = "EC2 instance type"
   type        = string
