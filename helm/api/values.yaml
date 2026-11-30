@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: 259851212818.dkr.ecr.us-east-1.amazonaws.com/api
-  tag: "1b81a9c"
+  tag: "a1900bb"
   pullPolicy: IfNotPresent
 
 service:
